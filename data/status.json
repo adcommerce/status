@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Elevated error rates on subset of R2 requests",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-11-28T22:25:23.025Z",
+ "updated": "2026-11-28T23:10:28.658Z",
  "open": [],
  "parts_order": [
   {
