@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Availability issues affecting Workers AI Deepgram models",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-11-28T23:10:28.658Z",
+ "updated": "2026-11-29T02:55:21.633Z",
  "open": [],
  "parts_order": [
   {
