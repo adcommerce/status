@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "R2 elevated 500 errors",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-11-30T12:30:41.027Z",
+ "updated": "2026-11-30T13:25:23.943Z",
  "open": [],
  "parts_order": [
   {
