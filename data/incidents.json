@@ -79,7 +79,7 @@
    "id": "2026-12-01-stores",
    "part": "stores",
    "started": "2026-12-01T06:25:24.769Z",
-   "resolved": null,
+   "resolved": "2026-12-01T07:00:47.404Z",
    "worst": "down",
    "cloudflare": true,
    "test": false,
@@ -95,6 +95,12 @@
      "state": "down",
      "mn": "Ажиллахгүй байна. Шалгаж байна. Cloudflare-д (манай хостинг) доголдол зарласан.",
      "en": "Not working. We're looking into it. Cloudflare (our hosting provider) reports an incident."
+    },
+    {
+     "t": "2026-12-01T07:00:47.404Z",
+     "state": "ok",
+     "mn": "Хэвийн ажиллаж байна.",
+     "en": "Working normally again."
     }
    ]
   }
