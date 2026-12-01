@@ -9,8 +9,8 @@
    "since": "2026-11-03T20:10:39.617Z"
   },
   "stores": {
-   "state": "degraded",
-   "since": "2026-12-01T06:25:24.769Z"
+   "state": "down",
+   "since": "2026-12-01T06:30:41.825Z"
   },
   "checkout": {
    "state": "ok",
@@ -32,7 +32,7 @@
  "today": {
   "date": "2026-12-01",
   "worst": {
-   "stores": "degraded"
+   "stores": "down"
   }
  },
  "providers": {
@@ -48,7 +48,7 @@
    ]
   }
  },
- "updated": "2026-12-01T06:25:24.769Z",
+ "updated": "2026-12-01T06:30:41.825Z",
  "open": [
   "2026-12-01-stores"
  ],
