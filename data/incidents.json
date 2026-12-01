@@ -109,7 +109,7 @@
    "part": "stores",
    "started": "2026-12-01T07:10:37.895Z",
    "resolved": null,
-   "worst": "degraded",
+   "worst": "down",
    "cloudflare": true,
    "test": false,
    "updates": [
@@ -118,6 +118,12 @@
      "state": "degraded",
      "mn": "Хэсэгчилсэн доголдол. Шалгаж байна. Cloudflare-д (манай хостинг) доголдол зарласан.",
      "en": "Partly degraded. We're looking into it. Cloudflare (our hosting provider) reports an incident."
+    },
+    {
+     "t": "2026-12-01T07:15:32.864Z",
+     "state": "down",
+     "mn": "Ажиллахгүй байна. Шалгаж байна. Cloudflare-д (манай хостинг) доголдол зарласан.",
+     "en": "Not working. We're looking into it. Cloudflare (our hosting provider) reports an incident."
     }
    ]
   }
