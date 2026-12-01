@@ -41,6 +41,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Cloudflare Analytics API Increased Latency",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk"
+    },
+    {
      "name": "Cloudflare Dashboard and API errors",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2"
@@ -53,7 +58,7 @@
    ]
   }
  },
- "updated": "2026-12-01T13:50:37.653Z",
+ "updated": "2026-12-01T13:55:30.528Z",
  "open": [],
  "parts_order": [
   {
