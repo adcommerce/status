@@ -9,8 +9,8 @@
    "since": "2026-11-03T20:10:39.617Z"
   },
   "stores": {
-   "state": "ok",
-   "since": "2026-12-01T07:00:47.404Z"
+   "state": "degraded",
+   "since": "2026-12-01T07:10:37.895Z"
   },
   "checkout": {
    "state": "ok",
@@ -48,8 +48,10 @@
    ]
   }
  },
- "updated": "2026-12-01T07:00:47.404Z",
- "open": [],
+ "updated": "2026-12-01T07:10:37.895Z",
+ "open": [
+  "2026-12-01-stores-2"
+ ],
  "parts_order": [
   {
    "id": "signin",
