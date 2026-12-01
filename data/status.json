@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Network Performance Issues in Eastern North America",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-01T17:05:24.429Z",
+ "updated": "2026-12-01T18:00:50.331Z",
  "open": [],
  "parts_order": [
   {
