@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Network Performance Issues in Istanbul, Turkey ",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-02T02:15:27.046Z",
+ "updated": "2026-12-02T06:55:20.761Z",
  "open": [],
  "parts_order": [
   {
