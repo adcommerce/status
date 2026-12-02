@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Network Performance Issues in Dallas–Fort Worth",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-02T16:00:51.228Z",
+ "updated": "2026-12-02T19:01:07.355Z",
  "open": [],
  "parts_order": [
   {
