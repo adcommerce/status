@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
-    },
-    {
      "name": "Network Performance Issues in Dallas–Fort Worth",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
@@ -56,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-03T12:15:29.420Z",
+ "updated": "2026-12-03T12:30:42.932Z",
  "open": [],
  "parts_order": [
   {
