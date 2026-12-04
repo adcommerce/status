@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "R2 performance issues in Canada",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-04T15:30:54.083Z",
+ "updated": "2026-12-04T15:40:32.214Z",
  "open": [],
  "parts_order": [
   {
