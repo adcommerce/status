@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Cloudflare Observability Dashboard / API",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-04T12:55:23.426Z",
+ "updated": "2026-12-04T15:30:54.083Z",
  "open": [],
  "parts_order": [
   {
