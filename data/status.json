@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Workers for Platforms deploy errors in Wrangler",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-04T22:40:43.316Z",
+ "updated": "2026-12-04T23:40:28.570Z",
  "open": [],
  "parts_order": [
   {
