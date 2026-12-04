@@ -39,7 +39,7 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "R2 performance issues in Canada",
+     "name": "Elevated R2 latency for North America region",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
     },
@@ -51,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-04T15:40:32.214Z",
+ "updated": "2026-12-04T15:45:34.923Z",
  "open": [],
  "parts_order": [
   {
