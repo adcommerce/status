@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Elevated R2 error rates in Dar es Salaam",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
-    },
-    {
      "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
@@ -56,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-05T16:00:45.540Z",
+ "updated": "2026-12-05T16:15:26.650Z",
  "open": [],
  "parts_order": [
   {
