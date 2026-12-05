@@ -39,7 +39,7 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Increased latency and errors for Workflows in WNAM",
+     "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
     },
@@ -51,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-05T14:10:27.495Z",
+ "updated": "2026-12-05T14:50:28.880Z",
  "open": [],
  "parts_order": [
   {
