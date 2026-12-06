@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Elevated R2 errors in Tel Aviv region",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-06T19:10:28.324Z",
+ "updated": "2026-12-06T19:25:26.353Z",
  "open": [],
  "parts_order": [
   {
