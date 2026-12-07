@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Cloudflare Network Interconnect Performance Issues",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-07T16:00:50.239Z",
+ "updated": "2026-12-07T16:15:36.058Z",
  "open": [],
  "parts_order": [
   {
