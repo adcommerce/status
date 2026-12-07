@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Degraded R2 download performance in Western North America",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-07T18:25:23.159Z",
+ "updated": "2026-12-07T18:50:31.279Z",
  "open": [],
  "parts_order": [
   {
