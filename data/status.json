@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Stream Subscription Update Issue",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-07T18:50:31.279Z",
+ "updated": "2026-12-07T20:25:21.575Z",
  "open": [],
  "parts_order": [
   {
