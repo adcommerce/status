@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Access Configuration Update Delays",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:00:47.545Z",
+ "updated": "2026-12-08T17:25:23.219Z",
  "open": [],
  "parts_order": [
   {
