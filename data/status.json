@@ -44,11 +44,6 @@
      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
     },
     {
-     "name": "Consumer WARP Errors",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -56,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-09T21:15:29.917Z",
+ "updated": "2026-12-09T21:20:41.698Z",
  "open": [],
  "parts_order": [
   {
