@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Increased errors with Cloudflare Workers and Pages Uploads",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-09T21:20:41.698Z",
+ "updated": "2026-12-09T21:30:48.369Z",
  "open": [],
  "parts_order": [
   {
