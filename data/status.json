@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Cloudflare Dashboard issues in EU region",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-09T20:35:25.120Z",
+ "updated": "2026-12-09T20:45:31.736Z",
  "open": [],
  "parts_order": [
   {
