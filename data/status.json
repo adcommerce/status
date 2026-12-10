@@ -39,7 +39,7 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+     "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
     },
@@ -51,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-10T16:35:25.610Z",
+ "updated": "2026-12-10T16:40:33.978Z",
  "open": [],
  "parts_order": [
   {
