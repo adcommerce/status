@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-10T21:10:31.317Z",
+ "updated": "2026-12-11T01:10:30.647Z",
  "open": [],
  "parts_order": [
   {
