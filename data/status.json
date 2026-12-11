@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Elevated R2 error rates in Western North America region",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-11T16:00:51.288Z",
+ "updated": "2026-12-11T16:15:30.209Z",
  "open": [],
  "parts_order": [
   {
