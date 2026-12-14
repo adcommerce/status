@@ -39,11 +39,6 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Network Performance Issues in Luoyang Beijiao, China",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -51,7 +46,7 @@
    ]
   }
  },
- "updated": "2026-12-14T08:20:31.882Z",
+ "updated": "2026-12-14T08:50:40.725Z",
  "open": [],
  "parts_order": [
   {
