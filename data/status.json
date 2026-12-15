@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "AI Gateway Meta models returning 503 errors",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-15T16:00:55.351Z",
+ "updated": "2026-12-15T16:25:29.909Z",
  "open": [],
  "parts_order": [
   {
