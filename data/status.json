@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "R2 performance issues in Chicago, Illinois",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-15T23:25:23.741Z",
+ "updated": "2026-12-16T08:10:40.441Z",
  "open": [],
  "parts_order": [
   {
