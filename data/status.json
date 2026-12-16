@@ -44,11 +44,6 @@
      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg"
     },
     {
-     "name": "Magic Transit packet loss in São Paulo",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
-    },
-    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -56,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-16T18:10:38.817Z",
+ "updated": "2026-12-16T18:15:36.689Z",
  "open": [],
  "parts_order": [
   {
