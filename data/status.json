@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Network Performance Issues in Asia Pacific",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
+    },
+    {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2026-12-16T19:50:29.063Z",
+ "updated": "2026-12-17T12:30:47.927Z",
  "open": [],
  "parts_order": [
   {
