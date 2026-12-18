@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Increased latency and packet loss in Mumbai and New Delhi.",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi"
+    },
+    {
      "name": "Increased HTTP Response Times",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
@@ -51,7 +56,7 @@
    ]
   }
  },
- "updated": "2026-12-18T05:30:41.526Z",
+ "updated": "2026-12-18T06:35:31.874Z",
  "open": [],
  "parts_order": [
   {
