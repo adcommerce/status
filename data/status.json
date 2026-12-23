@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Durable Objects and Downstream Service Errors in Western North America",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g"
+    },
+    {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
@@ -51,7 +56,7 @@
    ]
   }
  },
- "updated": "2026-12-22T22:10:42.779Z",
+ "updated": "2026-12-23T02:05:34.420Z",
  "open": [],
  "parts_order": [
   {
