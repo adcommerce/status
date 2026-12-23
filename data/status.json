@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Increased latency and cache purge delays in London, UK",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw"
+    },
+    {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
@@ -51,7 +56,7 @@
    ]
   }
  },
- "updated": "2026-12-23T02:46:00.260Z",
+ "updated": "2026-12-23T03:15:59.468Z",
  "open": [],
  "parts_order": [
   {
