@@ -160,7 +160,7 @@
    "id": "2026-12-24-admin",
    "part": "admin",
    "started": "2026-12-24T07:55:38.769Z",
-   "resolved": null,
+   "resolved": "2026-12-24T08:00:56.404Z",
    "worst": "degraded",
    "cloudflare": true,
    "test": false,
@@ -170,6 +170,12 @@
      "state": "degraded",
      "mn": "Хэсэгчилсэн доголдол. Шалгаж байна. Cloudflare-д (манай хостинг) доголдол зарласан.",
      "en": "Partly degraded. We're looking into it. Cloudflare (our hosting provider) reports an incident."
+    },
+    {
+     "t": "2026-12-24T08:00:56.404Z",
+     "state": "ok",
+     "mn": "Хэвийн ажиллаж байна.",
+     "en": "Working normally again."
     }
    ]
   }

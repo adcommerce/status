@@ -5,8 +5,8 @@
    "since": "2026-11-01T11:19:02.928Z"
   },
   "admin": {
-   "state": "degraded",
-   "since": "2026-12-24T07:55:38.769Z"
+   "state": "ok",
+   "since": "2026-12-24T08:00:56.404Z"
   },
   "stores": {
    "state": "ok",
@@ -53,10 +53,8 @@
    ]
   }
  },
- "updated": "2026-12-24T07:55:38.769Z",
- "open": [
-  "2026-12-24-admin"
- ],
+ "updated": "2026-12-24T08:00:56.404Z",
+ "open": [],
  "parts_order": [
   {
    "id": "signin",
