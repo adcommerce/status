@@ -42,16 +42,11 @@
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
-    },
-    {
-     "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
-     "impact": "minor",
-     "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
     }
    ]
   }
  },
- "updated": "2026-12-30T16:00:56.877Z",
+ "updated": "2026-12-30T16:25:29.795Z",
  "open": [],
  "parts_order": [
   {
