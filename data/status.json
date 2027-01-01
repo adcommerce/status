@@ -39,6 +39,11 @@
    "description": "Partially Degraded Service",
    "incidents": [
     {
+     "name": "Elevated R2 Latency",
+     "impact": "minor",
+     "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+    },
+    {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
@@ -46,7 +51,7 @@
    ]
   }
  },
- "updated": "2027-01-01T16:00:54.086Z",
+ "updated": "2027-01-01T17:15:32.520Z",
  "open": [],
  "parts_order": [
   {
